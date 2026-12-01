@@ -1,0 +1,1 @@
+{"embedding_dim": 128, "hidden_dim": 96, "dropout": 0.35, "max_len": 120}
